@@ -147,6 +147,24 @@ dream smaller. It was to **make reality the first checkpoint, not the last.**
 - **Keep the honest core; cut the façade.** The 40% that worked was worth more than the 60% that
   performed working.
 
+## What came next
+
+These lessons weren't left as theory. The honest successor to Q Studio is
+**[qml-hardware-survey](https://github.com/darkforest-labs/qml-hardware-survey)**, and it is
+deliberately everything Q Studio wasn't:
+
+- **one** small hybrid model (PennyLane + PyTorch), held fixed across every backend;
+- **a classical baseline on every single run** — each quantum result is reported next to a
+  parameter-matched classical one, so the comparison table can't lie;
+- **hard cost gates** — every real-hardware run demands an explicit `--max-cost-usd` and an
+  interactive confirmation (no more hidden Fargate quietly billing for a month);
+- **no "AI-powered" anything** — device selection is a ~40-line rubric, not a fantasy;
+- **~600 lines, not 12,789.**
+
+It makes no grand claims — it says up front that quantum ML "almost certainly isn't" better than
+classical at this scale, and then measures exactly that. The honesty is the point. Q Studio is the
+failure; `qml-hardware-survey` is what the failure taught us, written down as code.
+
 ## Why we're publishing this
 
 Dark Forest Labs is a small lab that builds with AI agents, and we treat our failures as
