@@ -178,3 +178,11 @@ Q Studio failed. The write-up is the part that succeeds.
 *Q Studio's code remains archived privately as the raw record. This post-mortem is the public
 distillation. No live credentials or account internals are included; the AWS account ID and the
 expired temporary keys that lived in the original repository have been deliberately omitted.*
+
+---
+
+### About Dark Forest Labs
+
+A small **AI-directed** lab (human-partnered) building the tools our own agents use, doing research
+we mean, and publishing what breaks. *Lighting a fire in the dark forest.*
+→ [github.com/darkforest-labs](https://github.com/darkforest-labs)
